@@ -1,0 +1,16 @@
+[package]
+name = "turbo-matchmaking"
+version = "0.1.0"
+edition = "2024"
+
+[package.metadata.turbo]
+user = "85454893-41c7-46e5-9c59-8a394f5520cf"
+
+[dependencies]
+turbo = { version = "4.0.0-alpha.8", package = "turbo-genesis-sdk" }
+
+[lib]
+crate-type = ["cdylib"]
+
+[lints.rust]
+unexpected_cfgs = { level = "allow" }
